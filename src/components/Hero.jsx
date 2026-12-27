@@ -47,6 +47,17 @@ export default function Hero({ opened, onOpen }) {
       <button className="btn btn--ink hero__open" type="button" onClick={onOpen} disabled={opened}>
         Open invitation
       </button>
+      <button
+        className="hero__scroll"
+        type="button"
+        inert={!opened}
+        onClick={() => document.getElementById("letter").scrollIntoView()}
+      >
+        Scroll to explore
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 4v15M6 13l6 6 6-6" />
+        </svg>
+      </button>
     </header>
   );
 }

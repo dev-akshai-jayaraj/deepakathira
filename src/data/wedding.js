@@ -7,7 +7,7 @@ export const wedding = {
   groom: "Deepak",
   bride: "Athira",
   occasion: "Evening Reception",
-  cover: { lead: "You are invited to the evening reception of" },
+  cover: { lead: "You are invited to the wedding event of" },
   heroPhoto: { src: img("hills.jpg"), alt: "Athira and Deepak in the tea hills" },
 
   letter: {
