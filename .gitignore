@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.env.local
+
+# originals from the client (web-sized copies live in public/)
+content_client/
